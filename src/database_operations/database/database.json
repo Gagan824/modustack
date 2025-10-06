@@ -1,0 +1,21 @@
+{
+    "username": "guptagagan824@gmail.com",
+    "password": "Gagan@824",
+    "max_layers": 4,
+    "max_applications":10,
+
+    "application_types": [
+        "Text Classification",
+        "Text Generation",
+        "Image Classification",
+        "Image Generation",
+        "Recommendation",
+        "Chatbot",
+        "Other"
+    ],
+    "applications":
+    [
+        
+
+    ]
+}
